@@ -1,0 +1,21 @@
+h1{
+    text-align: center;
+    font-size: 10em;
+    font-family: helvetica;
+}
+#container{
+    text-align: center;
+
+}
+button{
+    height: 100PX;
+    width: 100PX;
+    background-color: rgb(164, 192, 239);
+    border-radius: 50%;
+    transition: background-color  ease-in 0.5s;
+    font-weight: 300;
+    margin-left: 10px;
+}
+button:hover{
+    background-color: rgb(108, 108, 232);
+}
